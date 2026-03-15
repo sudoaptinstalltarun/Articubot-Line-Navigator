@@ -38,7 +38,7 @@ pip install opencv-python numpy
 1. Clone this repository into your ROS2 workspace:
 ```bash
 cd ~/ros2_ws/src
-git clone <your-repo-url>
+git clone https://github.com/sudoaptinstalltarun/Articubot-Line-Navigator.git
 ```
 
 2. Install dependencies:
