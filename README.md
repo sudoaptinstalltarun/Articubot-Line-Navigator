@@ -1,4 +1,6 @@
-# Articubot One - ROS2 Robot with Line Following Navigation
+# Articubot Line Navigator
+
+**Repository**: [https://github.com/sudoaptinstalltarun/Articubot-Line-Navigator](https://github.com/sudoaptinstalltarun/Articubot-Line-Navigator)
 
 This repository contains a ROS2-based robot project featuring Articubot One, integrated with SLAM, navigation, and advanced line following capabilities.
 
