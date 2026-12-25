@@ -35,28 +35,56 @@ pip install opencv-python numpy
 
 ## Installation
 
-1. Clone this repository into your ROS2 workspace:
+### 1. Create a ROS 2 Workspace
+
+Create the workspace and source directory if they do not already exist.
+
 ```bash
+mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
+```
+
+### 2. Clone the Repository
+
+```bash
 git clone https://github.com/sudoaptinstalltarun/Articubot-Line-Navigator.git
 ```
 
-2. Install dependencies:
+### 3. Install Dependencies
+
+Source ROS 2 Humble and install the required dependencies using rosdep.
+
 ```bash
+source /opt/ros/humble/setup.bash
 cd ~/ros2_ws
+rosdep update
 rosdep install --from-paths src --ignore-src -r -y
 ```
 
-3. Build the workspace:
+### 4. Build the Workspace
+
 ```bash
-colcon build
+colcon build --symlink-install
 ```
 
-4. Source the workspace:
+### 5. Source the Workspace
+
 ```bash
-source install/setup.bash
+source ~/ros2_ws/install/setup.bash
 ```
 
+### 6. Verify Installation
+
+Confirm that ROS 2 can discover both packages.
+
+```bash
+ros2 pkg list | grep -E '^(articubot_one|line_follower_pkg)$'
+```
+
+
+
+> **Note:** Source the workspace in every new terminal before running ROS 2 commands.
+```
 ## Usage
 
 ### 1. Spawn Robot in Gazebo
