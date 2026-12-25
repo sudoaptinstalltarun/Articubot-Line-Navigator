@@ -132,8 +132,8 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 
 Save the map:
 ```bash
-ros2 run nav2_map_server map_saver_cli -f ~/maps/my_map
-```
+mkdir -p ~/maps
+ros2 run nav2_map_server map_saver_cli -f ~/maps/my_map```
 
 ### 4. Navigation Setup
 
